@@ -24,7 +24,7 @@ export class Anthias implements INodeType {
 		description: 'Node for controlling Anthias deployments with the Anthias API',
 		icon: {
 			light: 'file:AnthiasIcon.svg',
-			dark: 'file:AnthiasIcon.dark.svg',
+			dark: 'file:AnthiasIcon.svg',
 		},
 		defaults: {
 			name: 'Anthias',

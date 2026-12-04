@@ -12,7 +12,8 @@ export class AnthiasCredentialsApi implements ICredentialType {
 
 	documentationUrl = 'https://github.com/Screenly/Anthias/blob/master/docs/README.md#accessing-the-rest-api';
 
-	icon: Icon = 'file:AnthiasIcon.svg';
+	// icon: Icon = 'file:AnthiasIcon.svg';
+	icon: Icon = { light: 'file:AnthiasIcon.svg', dark: 'file:AnthiasIcon.svg' };
 
 	properties: INodeProperties[] = [
 		// The credentials to get from user and save encrypted.
